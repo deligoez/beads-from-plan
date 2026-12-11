@@ -1,5 +1,11 @@
 # beads-from-plan
 
+> [!NOTE]
+> **Archived.** This project is no longer maintained. Its work continues in
+> [**tp**](https://github.com/deligoez/tp), a spec-to-task lifecycle manager for
+> AI coding agents: it breaks a spec into atomic, dependency-ordered tasks and
+> closes them with evidence. The documentation below stays here for reference.
+
 Claude Code skill that converts markdown implementation plans into structured [beads](https://github.com/steveyegge/beads) tasks with dependency tracking, coverage guarantees, and quality gates.
 
 ## The Problem
